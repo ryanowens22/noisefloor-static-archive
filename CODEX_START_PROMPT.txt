@@ -1,0 +1,14 @@
+Open and follow AGENTS.md and README.md.
+
+Goal: create a faithful, self-contained static archive of https://www.noisefloorpost.com and deploy it through GitHub Pages.
+
+Start by:
+1. Creating the Python virtual environment.
+2. Installing requirements.
+3. Running scripts/mirror_site.py.
+4. Previewing site/ locally.
+5. Running scripts/validate_site.py.
+6. Comparing desktop and mobile rendering against the live site.
+7. Fixing missing assets, broken links, Squarespace-only dependencies, console errors, and responsive-layout issues.
+
+Do not change DNS, cancel Squarespace, redesign the site, or modify the live Squarespace site. The first milestone is a faithful static copy committed to Git.
